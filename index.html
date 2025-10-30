@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vue 3 Todo App (CDN)</title>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>Todo List</h1>
+
+    <div class="todo-input">
+      <input v-model="newTask" placeholder="Enter a task" />
+      <button @click="addTask">Add</button>
+    </div>
+
+    <ul>
+      <li v-for="(task, index) in todos" :key="index">
+        <input type="checkbox" v-model="task.done" />
+        <span :class="{ done: task.done }">{{ task.text }}</span>
+        <button @click="editTask(index)">✏️</button>
+        <button @click="deleteTask(index)">🗑️</button>
+      </li>
+    </ul>
+
+    <div v-if="editing !== null">
+      <h3>Edit Task</h3>
+      <input v-model="editedText" />
+      <button @click="updateTask">Update</button>
+      <button @click="cancelEdit">Cancel</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

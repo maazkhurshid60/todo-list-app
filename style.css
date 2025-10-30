@@ -1,0 +1,47 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f9fb;
+  padding: 30px;
+}
+#app {
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1 {
+  text-align: center;
+  color: #42b883;
+}
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+.todo-input {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+input {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+span{
+    margin-right: 20px;
+}
+button {
+  background: #42b883;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+button:hover {
+  background: #2c9a6b;
+}
